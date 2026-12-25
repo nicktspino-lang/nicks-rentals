@@ -66,3 +66,44 @@
 .viewer-stage img.is-changing{opacity:.12;transform:scale(.97)}
 .hero-machine img{mix-blend-mode:normal;filter:drop-shadow(0 35px 40px rgba(0,0,0,.7))}
 @media(max-width:650px){.rental-badge{right:12px;top:12px;padding:8px 10px}.rental-badge strong{font-size:23px}.card-info{border-top-color:rgba(255,255,255,.13)}}
+
+/* Charcoal refresh: dark gray surfaces with brighter, readable text */
+:root{--ink:#202127;--panel:#2b2d35;--white:#fbfaff;--muted:#e0dce6}
+body{background:#202127;color:#fbfaff}
+.site-header{background:rgba(35,36,43,.96)}
+.hero{background:radial-gradient(ellipse at 78% 50%,#49345d 0,transparent 48%),linear-gradient(115deg,#292a31 0%,#303039 58%,#24252c 100%)}
+.hero-grid{opacity:.24}
+.rental-section{background:#24252c;color:#fbfaff}
+.section-heading>p{color:#e0dce6}
+.mower-card{background:linear-gradient(135deg,#363740,#2b2c34);border:1px solid rgba(210,178,245,.3);color:#fbfaff}
+.card-info{border-left-color:rgba(255,255,255,.2)}
+.card-kicker{color:#dfc2ff}
+.card-title b{color:#c58cff}
+.card-desc{color:#e4dfea}
+.card-availability{color:#e2d8ec}
+.rental-note{color:#ded8e5}
+.cleanup-section{background:linear-gradient(110deg,#393044,#292a32)}
+.cleanup-art{background:radial-gradient(ellipse at 45% 50%,rgba(144,70,222,.55),transparent 58%),linear-gradient(140deg,#49345d,#2b2c34)}
+.quote-section{background:#24252c;color:#fbfaff}
+.quote-copy>p{color:#e0dce6}
+.quote-contact span{color:#d0c8d8}
+.quote-form{background:#363740;color:#fbfaff;border-color:rgba(210,178,245,.3)}
+.quote-form input,.quote-form textarea{background:#26272f;border-color:#66606f;color:#fff}
+.quote-form input::placeholder,.quote-form textarea::placeholder{color:#c4bdcc}
+.form-note{color:#d0c8d8}
+.form-feedback{color:#e2c7ff}
+.service-area{background:radial-gradient(ellipse at 50% 0,rgba(142,66,237,.28),transparent 60%),#292a32}
+.service-area>p{color:#e0dce6}
+.service-area .area-foot{color:#c9c1d0}
+.site-footer{background:#202127}
+.site-footer>small{color:#c4bdcc}
+.modal-panel{background:#34353e;color:#fbfaff;border-color:rgba(210,178,245,.4)}
+.modal-close{color:#fff}
+.modal-image{background:radial-gradient(ellipse,rgba(142,66,237,.32),#292a32 72%)}
+.modal-content>p,.modal-small{color:#e0dce6}
+.modal-price span{color:#e0dce6}
+.viewer-360{background:radial-gradient(ellipse at 50% 48%,#51405f 0,#30313a 70%)}
+.viewer-topline{color:#f0e4fb}
+.viewer-note{color:#eee6f5!important}
+.viewer-stage img{filter:drop-shadow(0 24px 22px #0008)}
+@media(max-width:650px){.desktop-nav.mobile-open{background:#30313a}}
