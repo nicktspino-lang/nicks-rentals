@@ -184,3 +184,32 @@ body.galaxy .header-cta{padding:10px 13px;font-size:9px}
 .rental-icon-nav svg{display:block;width:clamp(66px,8vw,94px);height:auto;overflow:visible;filter:drop-shadow(0 0 12px #a95bff66)}
 .rental-icon-nav span{font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:2px;color:#d8b8ff}
 @media(max-width:650px){.rental-icon-nav{gap:clamp(18px,7vw,42px);margin:8px auto 18px}.rental-icon-nav a{min-width:70px}.rental-icon-nav svg{width:64px}.rental-icon-nav span{font-size:9px;letter-spacing:1.4px}}
+
+/* Mobile-first compact above-the-fold rental chooser */
+@media(max-width:650px){
+ .cosmic-hero{min-height:390px;padding:42px 6vw 34px;display:flex;align-items:center}
+ .cosmic-copy{max-width:100%;position:relative;z-index:2}
+ .cosmic-copy .eyebrow{font-size:9px;letter-spacing:1.5px;margin-bottom:18px}
+ .cosmic-copy h1{font-size:clamp(58px,14.5vw,82px);line-height:.82;letter-spacing:-1.5px;margin:0 0 18px}
+ .cosmic-copy>p{font-size:14px;line-height:1.45;margin:0 0 18px;max-width:94%}
+ .cosmic-copy .button{padding:14px 18px;font-size:10px}
+ .cosmic-copy .hero-proof{font-size:8px;letter-spacing:1.2px;margin-top:18px}
+ .cosmic-stamp{width:76px;height:76px;right:6%;bottom:18px;opacity:.55}
+ .cosmic-stamp span{font-size:38px}
+ .cosmic-stamp small{font-size:5px;bottom:8px}
+ .hub-section{padding:30px 0 38px 14px}
+ .hub-section>.section-heading{padding-right:14px;gap:10px;margin-bottom:10px}
+ .hub-section .section-heading .eyebrow{font-size:9px;letter-spacing:1.5px}
+ .hub-section .section-heading h2{font-size:clamp(42px,11vw,58px);line-height:.88;margin:10px 0}
+ .hub-section .section-heading>p{font-size:12px;line-height:1.4;margin:0;max-width:100%}
+ .rental-icon-nav{gap:clamp(14px,6vw,30px);margin:12px auto 12px;padding:0 8px}
+ .rental-icon-nav a{min-width:64px;gap:4px}
+ .rental-icon-nav svg{width:48px}
+ .rental-icon-nav span{font-size:8px;letter-spacing:1.1px}
+ .hub-cards{margin-top:12px;gap:9px;padding-bottom:8px}
+ .hub-card{flex-basis:74vw;max-width:270px}
+ .hub-visual{height:145px}
+ .hub-card-copy{padding:12px}
+ .hub-card-copy h3{font-size:28px;line-height:.95}
+ .hub-card-copy p{font-size:10px;line-height:1.35}
+}
