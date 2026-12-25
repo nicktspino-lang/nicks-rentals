@@ -169,3 +169,10 @@ body.galaxy .header-cta{padding:10px 13px;font-size:9px}
  .hub-card-copy p{font-size:11px;min-height:0}
  .hub-link{font-size:8px}
 }
+
+/* Floating transparent rental category icons */
+.rental-cutout{position:absolute;z-index:3;top:12px;right:12px;width:clamp(64px,8vw,105px);height:auto;color:#f7efff;filter:drop-shadow(0 4px 10px #08050dcc);opacity:.94;pointer-events:none}
+.hub-visual .hub-number{z-index:4}
+.hub-visual>img{position:relative;z-index:1}
+.hub-visual .hub-price{z-index:4}
+@media(max-width:650px){.rental-cutout{width:76px;top:9px;right:9px}}
