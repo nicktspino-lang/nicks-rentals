@@ -297,3 +297,41 @@ body.galaxy .header-cta{padding:10px 13px;font-size:9px}
  .detail-art.camper-cutout-art{height:235px}
  .detail-art.camper-cutout-art .scene-caption{font-size:7px;letter-spacing:1.4px}
 }
+
+
+/* Contrast pass: deepen gray surfaces and strengthen readable text */
+:root{
+  --muted:#d0c7d8;
+  --line:rgba(255,255,255,.16);
+}
+.detail-hero.cleanup-detail{
+  background:radial-gradient(ellipse at 78% 48%,rgba(142,66,237,.16),transparent 48%),linear-gradient(120deg,#17111f 0%,#21152c 100%);
+}
+.scope-section{background:#17111f;color:#fbf8ff}
+.scope-section .eyebrow,.cleanup-quote .eyebrow{color:#dfbaff}
+.scope-grid article{background:#21172c;border:1px solid rgba(197,140,255,.24);padding:22px}
+.scope-grid article h3{color:#fff}
+.scope-grid article p,.scope-exclusion{color:#e8e1ee}
+.cleanup-quote,.inquiry-section{background:#120d19;color:#fbf8ff}
+.cleanup-quote>div>p,.inquiry-section>div>p{color:#e5ddec}
+.inquiry-form{background:#21172c;border:1px solid rgba(197,140,255,.42);box-shadow:0 20px 55px rgba(0,0,0,.45)}
+.inquiry-form label{color:#fff}
+.inquiry-form input,.inquiry-form textarea,.inquiry-form select{background:#100b16;color:#fff;border:1px solid #8e7a9f}
+.inquiry-form input::placeholder,.inquiry-form textarea::placeholder{color:#c5b9cf;opacity:1}
+.inquiry-form input:focus,.inquiry-form textarea:focus,.inquiry-form select:focus{border-color:#c58cff;box-shadow:0 0 0 3px rgba(179,108,255,.18)}
+.inquiry-form small{color:#e2d8ea}
+.cleanup-gallery{background:#100b16}
+.gallery-head>p{color:#e4dbea}
+.gallery-controls{color:#fff}
+.gallery-controls button{background:#321b47;border-color:#c58cff;color:#fff}
+.camper-notes{background:#21172c;border:1px solid rgba(197,140,255,.22);border-left:3px solid #c58cff}
+.delivery-grid article{background:#21172c;border:1px solid rgba(197,140,255,.22);padding:22px}
+.delivery-grid p{color:#e9e2ef}
+.tour-section{background:#100b16}
+.tour-section .section-heading>p{color:#e4dbea}
+.site-header{background:rgba(8,5,13,.96);border-bottom-color:rgba(255,255,255,.18)}
+.site-footer{background:#09060e;color:#f8f5fb;border-top:1px solid rgba(255,255,255,.18)}
+@media(max-width:650px){
+  .scope-grid article,.delivery-grid article{padding:18px}
+  .cleanup-gallery{padding-left:5vw;padding-right:5vw}
+}
