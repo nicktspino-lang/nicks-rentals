@@ -398,3 +398,10 @@ img.logo{width:42px;height:42px;flex:none}
 .camper-cutout-art .scene-caption{position:static;display:block;margin-top:8px;text-align:center}
 @media(max-width:899px){.home .rc.cl{grid-column:1/-1}.home .rc.cl .pic{aspect-ratio:16/7}}
 @media(min-width:900px){.home .lineup{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Side bars as lightsaber blades that slowly extend and retract */
+body.galaxy:after{border:0;box-shadow:none;opacity:1;
+ background:linear-gradient(90deg,#fff 0 3px,#d9b4ff 3px 5px,#a44bffcc 5px 8px,#8e2fff55 13px,transparent 22px) left 3px top 0/22px 100% no-repeat,
+  linear-gradient(270deg,#fff 0 3px,#d9b4ff 3px 5px,#a44bffcc 5px 8px,#8e2fff55 13px,transparent 22px) right 3px top 0/22px 100% no-repeat;
+ animation:saber 4.5s ease-in-out infinite alternate}
+@keyframes saber{0%{clip-path:inset(82% 0 0 0)}100%{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){body.galaxy:after{animation:none}}
