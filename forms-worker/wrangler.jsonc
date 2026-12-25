@@ -1,0 +1,10 @@
+{
+  "name": "nicks-rentals-forms",
+  "account_id": "68b584892c8bc64de1e8df590fcb029b",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "send_email": [{ "name": "EMAIL", "destination_address": "nicksrentals716@gmail.com", "allowed_sender_addresses": ["forms@nicksrentalswny.com"] }],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "7160", "simple": { "limit": 5, "period": 60 } }]
+}

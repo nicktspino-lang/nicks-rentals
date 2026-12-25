@@ -36,21 +36,6 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   menuToggle.setAttribute('aria-expanded', 'false');
 }));
 document.getElementById('year').textContent = new Date().getFullYear();
-const form = document.getElementById('quote-form');
-form.addEventListener('submit', event => {
-  event.preventDefault();
-  const data = new FormData(form);
-  const subject = encodeURIComponent('One-time overgrown yard cleanup quote request');
-  const body = encodeURIComponent(
-    'Name: ' + data.get('name') + '\n' +
-    'Contact: ' + data.get('contact') + '\n' +
-    'Property address: ' + data.get('address') + '\n' +
-    'Yard details: ' + (data.get('details') || 'Not provided') + '\n\n' +
-    'Service requested: mowing and edging only.'
-  );
-  document.getElementById('form-feedback').textContent = 'Opening your email app with the quote request. Please send the prepared message to complete your request.';
-  window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
-});
 
 // Reliable automatic angle carousel for the exact Gravely ZT HD 52 (model 991277).
 // Starts immediately when the details modal opens and stops when it closes.
