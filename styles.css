@@ -396,3 +396,5 @@ img.logo{width:42px;height:42px;flex:none}
 .camper-cutout-art .camp-stars{display:none}
 .camper-cutout-art .camper-photo{width:100%!important;max-width:100%!important;height:auto!important;margin:0;filter:none;transform:none!important;object-fit:cover!important}
 .camper-cutout-art .scene-caption{position:static;display:block;margin-top:8px;text-align:center}
+@media(max-width:899px){.home .rc.cl{grid-column:1/-1}.home .rc.cl .pic{aspect-ratio:16/7}}
+@media(min-width:900px){.home .lineup{grid-template-columns:repeat(3,minmax(0,1fr))}}
