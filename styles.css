@@ -373,3 +373,26 @@ body.galaxy .site-header{z-index:20}
   body.galaxy .cosmic-stamp{display:none}
   body.galaxy .camper-word{transform:translateY(-14px)}
 }
+
+/* 2026 visual refresh: compact horizontal layout */
+img.logo{width:42px;height:42px;flex:none}
+.camper-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid #b36cff66;position:relative;z-index:1}
+.home .slim{text-align:center;padding:4px 16px 14px}.home .slim p{margin:0;font-size:12px;letter-spacing:.18em;color:#c29bff;font-weight:700}
+.home .slim h1{margin:8px 0 0;font:900 clamp(34px,8vw,64px)/1 var(--display);text-transform:uppercase;letter-spacing:0}
+.home .lineup{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 12px;max-width:1200px;margin:0 auto}
+.home .rc{background:#171020;border:1px solid #b36cff55;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.home .rc:hover{transform:translateY(-4px);border-color:#d2a1ff}
+.home .pic{aspect-ratio:4/3;background:#241834;position:relative;overflow:hidden;display:grid;place-items:center;color:#b36cff}
+.home .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.home .mw .pic img{object-fit:contain;padding:6px;box-sizing:border-box}.home .pic svg{width:62%}
+.home .txt{padding:10px 10px 12px;display:flex;flex-direction:column;flex:1}.home .txt h3{margin:0;font:800 24px/1 var(--display);text-transform:uppercase}
+.home .txt p{margin:4px 0 6px;font-size:12px;line-height:1.35;color:#c9c1d0}.home .txt b{color:#c29bff;font-size:13px}
+.home .txt span{margin-top:auto;text-align:center;padding:10px 4px;border-radius:9px;background:#8e42ed;font-weight:800;font-size:12px;position:relative;top:4px}
+.home .txt b+span{margin-top:auto}.home .txt b{margin-bottom:8px}
+.home .contact{text-align:center;padding:16px 12px 24px}.home .contact p{margin:0 0 10px;font-size:12px;color:#c9c1d0}
+.home .contact div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px;margin:auto}.home .contact a{border:1px solid #b36cff88;border-radius:10px;padding:12px;font-weight:800;font-size:14px}
+.home .site-footer{display:none}
+@media(min-width:900px){.home .lineup{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0 24px}.home .txt{padding:14px 16px 18px}.home .txt h3{font-size:30px}.home .txt p{font-size:13px}.home .txt b{font-size:17px}}
+.camper-cutout-art{display:block!important;height:auto!important;min-height:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important;transform:none!important}
+.camper-cutout-art .camp-stars{display:none}
+.camper-cutout-art .camper-photo{width:100%!important;max-width:100%!important;height:auto!important;margin:0;filter:none;transform:none!important;object-fit:cover!important}
+.camper-cutout-art .scene-caption{position:static;display:block;margin-top:8px;text-align:center}
