@@ -128,3 +128,44 @@ body.galaxy .site-header,body.galaxy main,body.galaxy footer{position:relative;z
 .scope-section{background:#30313a}.scope-grid article span{font:900 32px var(--display);color:#d2a1ff}.scope-exclusion{margin-top:22px;color:#e0dce6;font-size:11px}.cleanup-quote{background:#292a32}
 @media(max-width:850px){.hub-cards{grid-template-columns:1fr 1fr}.detail-hero{padding:70px 7vw;grid-template-columns:1fr}.detail-art,.cleanup-scene{height:340px}.cosmic-stamp{right:8%;width:170px;height:170px}.inquiry-section,.cleanup-quote{gap:6%}}
 @media(max-width:650px){body.galaxy:after{border-left-width:2px;border-right-width:2px}.cosmic-hero{min-height:560px;padding:75px 7vw}.cosmic-copy h1{font-size:clamp(76px,19vw,118px)}.cosmic-stamp{width:110px;height:110px;right:8%;top:auto;bottom:35px}.cosmic-stamp span{font-size:55px}.cosmic-stamp small{font-size:6px;bottom:14px}.hero-orbit{width:340px;height:180px;right:-35%;top:28%}.hub-section,.tour-section,.scope-section,.delivery-section{padding:75px 6vw}.hub-cards{grid-template-columns:1fr}.hub-visual{height:230px}.hub-card-copy p{min-height:0}.detail-hero{padding:65px 7vw;gap:25px}.detail-copy h1{font-size:clamp(72px,17vw,110px)}.detail-art,.cleanup-scene{height:300px}.camper-tour{height:370px}.tour-arrow{width:38px;height:48px;font-size:32px}.delivery-grid,.scope-grid{grid-template-columns:1fr}.inquiry-section,.cleanup-quote{grid-template-columns:1fr;padding:75px 7vw;gap:30px}.inquiry-form{padding:24px 19px}.delivery-section h2,.scope-section h2,.inquiry-section h2{font-size:64px}}
+
+/* Compact header and horizontal rental lineup */
+body.galaxy .site-header{height:64px;padding:0 4vw}
+body.galaxy .brand{gap:8px}
+body.galaxy .brand-mark{width:34px;height:34px;font-size:20px}
+body.galaxy .brand-name{font-size:15px}
+body.galaxy .brand-name small{font-size:7px;letter-spacing:1.5px}
+body.galaxy .desktop-nav{gap:22px;font-size:11px}
+body.galaxy .header-cta{padding:10px 13px;font-size:9px}
+.hub-section{padding-top:72px;padding-bottom:76px}
+.hub-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.hub-visual{height:clamp(155px,19vw,225px)}
+.hub-card-copy{padding:20px}
+.hub-card-copy h3{font-size:clamp(30px,3vw,43px)}
+@media(max-width:850px){
+ body.galaxy .site-header{height:58px;padding:0 4vw}
+ body.galaxy .desktop-nav{gap:12px;font-size:10px}
+ body.galaxy .header-cta{padding:9px 10px;font-size:8px}
+ .hub-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ .hub-card-copy{padding:14px}
+ .hub-card-copy h3{font-size:clamp(27px,4vw,36px)}
+ .hub-card-copy p{font-size:11px}
+ .hub-link{font-size:8px}
+}
+@media(max-width:650px){
+ body.galaxy .site-header{height:56px;padding:0 12px}
+ body.galaxy .brand-mark{width:30px;height:30px;font-size:18px}
+ body.galaxy .brand-name{font-size:13px}
+ body.galaxy .brand-name small{font-size:6px;letter-spacing:1px}
+ body.galaxy .desktop-nav{display:none}
+ body.galaxy .header-cta{padding:8px 9px;font-size:8px;letter-spacing:.5px}
+ .hub-section{padding:55px 0 60px 16px}
+ .hub-section>.section-heading{padding-right:16px}
+ .hub-cards{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;padding:0 16px 14px 0;margin-top:25px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#a76be0 #34313b}
+ .hub-card{flex:0 0 78vw;max-width:310px;scroll-snap-align:start}
+ .hub-visual{height:190px}
+ .hub-card-copy{padding:16px}
+ .hub-card-copy h3{font-size:34px}
+ .hub-card-copy p{font-size:11px;min-height:0}
+ .hub-link{font-size:8px}
+}
