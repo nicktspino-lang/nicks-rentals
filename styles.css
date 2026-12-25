@@ -176,3 +176,11 @@ body.galaxy .header-cta{padding:10px 13px;font-size:9px}
 .hub-visual>img{position:relative;z-index:1}
 .hub-visual .hub-price{z-index:4}
 @media(max-width:650px){.rental-cutout{width:76px;top:9px;right:9px}}
+
+/* Three floating category shortcuts, aligned side-by-side above the cards */
+.rental-icon-nav{display:flex;justify-content:center;align-items:flex-end;gap:clamp(28px,8vw,100px);width:100%;margin:22px auto 26px;padding:0 16px}
+.rental-icon-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:88px;color:#f5eaff;text-decoration:none;transition:transform .2s ease,color .2s ease}
+.rental-icon-nav a:hover{transform:translateY(-5px);color:#c58aff}
+.rental-icon-nav svg{display:block;width:clamp(66px,8vw,94px);height:auto;overflow:visible;filter:drop-shadow(0 0 12px #a95bff66)}
+.rental-icon-nav span{font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:2px;color:#d8b8ff}
+@media(max-width:650px){.rental-icon-nav{gap:clamp(18px,7vw,42px);margin:8px auto 18px}.rental-icon-nav a{min-width:70px}.rental-icon-nav svg{width:64px}.rental-icon-nav span{font-size:9px;letter-spacing:1.4px}}
