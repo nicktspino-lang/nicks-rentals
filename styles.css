@@ -11,3 +11,58 @@
 .viewer-controls span{font:800 12px var(--font);min-width:42px;text-align:center}
 .viewer-note{position:absolute;bottom:10px;left:12px;right:12px;text-align:center;font-size:8px!important;line-height:1.35!important;color:#7c7185!important;margin:0}
 @media(max-width:650px){.viewer-360{min-height:300px}.viewer-stage{padding:42px 4px 45px}.viewer-stage img{width:110%}.viewer-topline{left:12px;right:12px;font-size:7px}.viewer-note{font-size:7px!important}}
+
+/* Dark, high-contrast rental card and quote section refresh */
+.rental-section{background:#0d0913;color:#f8f5fb}
+.section-heading .eyebrow{color:#c8a6ed}
+.section-heading>p{color:#c1b7ca}
+.section-heading h2 em{color:#b36cff}
+.mower-card{background:linear-gradient(135deg,#1b1225,#100b17);border:1px solid rgba(179,108,255,.28);color:#f8f5fb;box-shadow:0 18px 48px rgba(0,0,0,.24)}
+.mower-card:hover{box-shadow:0 24px 58px rgba(0,0,0,.42),0 0 0 1px rgba(179,108,255,.35)}
+.card-image{background:radial-gradient(ellipse,rgba(142,66,237,.25),transparent 70%)}
+.card-image img{filter:drop-shadow(0 24px 25px rgba(0,0,0,.55))}
+.card-info{border-left-color:rgba(255,255,255,.13)}
+.card-kicker{color:#c69af0}
+.card-title b{color:#b36cff}
+.card-desc{color:#c5bacf}
+.card-availability{font-size:9px;font-weight:900;letter-spacing:1.3px;color:#b9a6ca}
+.card-corner{display:none}
+.rental-badge{position:absolute;right:22px;top:22px;z-index:3;display:flex;align-items:baseline;gap:5px;padding:10px 14px;background:linear-gradient(135deg,#a855f7,#7028ba);color:#fff;box-shadow:0 8px 24px #0007;border:1px solid #d7b6ff}
+.rental-badge strong{font:900 28px/1 var(--display)}
+.rental-badge small{font-size:9px;font-weight:900;letter-spacing:1px}
+.rental-note{color:#c0b5ca}
+.rental-note span{color:#c18aff}
+.quote-section{background:#100b17;color:#f8f5fb}
+.quote-copy .eyebrow{color:#c8a6ed}
+.quote-copy>p{color:#c1b7ca}
+.quote-copy h2 em{color:#b36cff}
+.quote-contact{border-top-color:rgba(255,255,255,.16)}
+.quote-contact span{color:#b6a9c0}
+.quote-contact a{color:#c18aff}
+.quote-form{background:#1b1324;color:#f8f5fb;border:1px solid rgba(179,108,255,.25);box-shadow:0 18px 55px rgba(0,0,0,.3)}
+.form-top{color:#c18aff}
+.quote-form input,.quote-form textarea{background:#100b17;border-color:#49345c;color:#fff}
+.quote-form input::placeholder,.quote-form textarea::placeholder{color:#9f91aa}
+.quote-form input:focus,.quote-form textarea:focus{border-color:#b36cff;box-shadow:0 0 0 3px rgba(179,108,255,.16)}
+.form-note{color:#b5a9bf}
+.form-feedback{color:#d3b1ff}
+.rental-section .section-heading>p{color:#c1b7ca}
+.modal-panel{background:#171020;color:#f8f5fb;border:1px solid rgba(179,108,255,.35)}
+.modal-close{color:#fff}
+.modal-image{background:radial-gradient(ellipse,rgba(142,66,237,.28),#100b17 72%)}
+.modal-content .eyebrow{color:#c8a6ed}
+.modal-content h2 em{color:#b36cff}
+.modal-content>p,.modal-small{color:#c4b8ce}
+.modal-price{color:#fff}
+.modal-price span{color:#c3b4d0}
+.viewer-360{background:radial-gradient(ellipse at 50% 48%,#342044 0,#171020 70%)}
+.viewer-topline{color:#d5b7f3}
+.viewer-live i{background:#b36cff;box-shadow:0 0 10px #b36cff}
+.viewer-controls{background:#09060dcc;border-color:#ffffff35}
+.viewer-controls button{background:#853bd0}
+.viewer-controls span{color:#fff}
+.viewer-note{color:#c4b6ce!important}
+.viewer-stage img{filter:drop-shadow(0 24px 22px #0009);transition:opacity .14s ease,transform .14s ease}
+.viewer-stage img.is-changing{opacity:.12;transform:scale(.97)}
+.hero-machine img{mix-blend-mode:normal;filter:drop-shadow(0 35px 40px rgba(0,0,0,.7))}
+@media(max-width:650px){.rental-badge{right:12px;top:12px;padding:8px 10px}.rental-badge strong{font-size:23px}.card-info{border-top-color:rgba(255,255,255,.13)}}
