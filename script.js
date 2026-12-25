@@ -1,4 +1,6 @@
 const modal = document.getElementById('mower-modal');
+let startMowerAuto = () => {};
+let stopMowerAuto = () => {};
 const openButtons = [document.getElementById('open-mower'), document.getElementById('open-mower-card')];
 const closeButtons = document.querySelectorAll('[data-close-modal]');
 let lastFocus = null;
@@ -8,11 +10,13 @@ function openModal() {
   modal.setAttribute('aria-hidden', 'false');
   document.body.style.overflow = 'hidden';
   modal.querySelector('.modal-close').focus();
+  startMowerAuto();
 }
 function closeModal() {
   modal.classList.remove('is-open');
   modal.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
+  stopMowerAuto();
   if (lastFocus) lastFocus.focus();
 }
 openButtons.forEach(button => button && button.addEventListener('click', openModal));
@@ -48,67 +52,67 @@ form.addEventListener('submit', event => {
   window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
 });
 
-// Automatic product-angle viewer. Three matching Gravely ZT HD 52 product photos
-// rotate on a timer while the modal is open; swipe and arrow controls remain available.
+// Reliable automatic angle carousel for the exact Gravely ZT HD 52 (model 991277).
+// Starts immediately when the details modal opens and stops when it closes.
 const viewer = document.getElementById('mower-viewer');
 if (viewer) {
   const product = document.getElementById('viewer-mower-image');
   const angleReadout = document.getElementById('viewer-angle');
   const views = [
-    { src: 'https://etmrentals.com/wp-content/uploads/991277_ZT-HD_52_FR34-1200x900-33e90ef-e1701198840552-768x522.png', angle: 0 },
-    { src: 'https://etmrentals.com/wp-content/uploads/991277_ZT-HD_52_FL34-1200x900-33e90ef-768x576.png', angle: 120 },
-    { src: 'https://etmrentals.com/wp-content/uploads/991277_ZT-HD_52_PR-1200x900-33e90ef-768x576.png', angle: 240 }
+    { src: 'https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769084066-ED4M9E6UIZP45AJHXRDY/991277_ZT-HD_52_FR34.png', angle: 0 },
+    { src: 'https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769082696-Z34KTUN178UXH8BKKT4V/991277_ZT-HD_52_FL34.png', angle: 120 },
+    { src: 'https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769082701-NXC7KD5A3574WQWYFHB0/991277_ZT-HD_52_PR.png', angle: 240 }
   ];
-  let index = 0, timer = null, dragging = false, startX = 0, moved = false;
+  // Preload the two alternate angles so the first rotation is not delayed.
+  views.slice(1).forEach(view => { const preload = new Image(); preload.src = view.src; });
+  let index = 0, timer = null, dragging = false, startX = 0;
   const paint = () => {
     product.classList.add('is-changing');
     window.setTimeout(() => {
       product.src = views[index].src;
       angleReadout.textContent = views[index].angle + '°';
       product.classList.remove('is-changing');
-    }, 140);
+    }, 130);
   };
   const next = direction => {
     index = (index + direction + views.length) % views.length;
     paint();
   };
-  const stopAuto = () => {
-    if (timer) window.clearInterval(timer);
+  stopMowerAuto = () => {
+    if (timer !== null) window.clearInterval(timer);
     timer = null;
   };
-  const startAuto = () => {
-    stopAuto();
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      timer = window.setInterval(() => next(1), 1450);
-    }
+  startMowerAuto = () => {
+    stopMowerAuto();
+    // Auto-rotation is intentional here because the user explicitly requested it.
+    timer = window.setInterval(() => next(1), 1700);
   };
   document.getElementById('viewer-left')?.addEventListener('click', () => next(-1));
   document.getElementById('viewer-right')?.addEventListener('click', () => next(1));
   viewer.addEventListener('pointerdown', event => {
     if (event.target.closest('button')) return;
-    dragging = true; moved = false; startX = event.clientX;
-    viewer.setPointerCapture(event.pointerId); viewer.classList.add('is-dragging');
-    stopAuto();
+    dragging = true; startX = event.clientX;
+    viewer.setPointerCapture(event.pointerId);
+    viewer.classList.add('is-dragging');
+    stopMowerAuto();
   });
   viewer.addEventListener('pointermove', event => {
     if (!dragging) return;
     const delta = event.clientX - startX;
-    if (Math.abs(delta) > 34 && !moved) {
+    if (Math.abs(delta) > 32) {
       next(delta < 0 ? 1 : -1);
-      moved = true;
       startX = event.clientX;
     }
   });
   const stopDrag = () => {
     if (!dragging) return;
-    dragging = false; viewer.classList.remove('is-dragging');
-    startAuto();
+    dragging = false;
+    viewer.classList.remove('is-dragging');
+    startMowerAuto();
   };
   viewer.addEventListener('pointerup', stopDrag);
   viewer.addEventListener('pointercancel', stopDrag);
-  const observer = new MutationObserver(() => {
-    if (modal.classList.contains('is-open')) startAuto();
-    else stopAuto();
+  product.addEventListener('error', () => {
+    angleReadout.textContent = 'IMAGE UNAVAILABLE';
   });
-  observer.observe(modal, { attributes: true, attributeFilter: ['class'] });
 }
