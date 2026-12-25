@@ -213,3 +213,25 @@ body.galaxy .header-cta{padding:10px 13px;font-size:9px}
  .hub-card-copy h3{font-size:28px;line-height:.95}
  .hub-card-copy p{font-size:10px;line-height:1.35}
 }
+
+/* Final requested layout: product selector above hero; mower + camper first row; cleanup below */
+.rental-icon-nav{order:-1;margin:8px auto 10px;gap:clamp(24px,7vw,88px);padding:4px 12px}
+.rental-icon-nav svg{width:clamp(52px,6vw,76px)}
+.hub-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hub-card.cleanup-hub{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.hub-card.cleanup-hub .hub-visual{height:100%;min-height:230px}
+@media(max-width:650px){
+ .rental-icon-nav{margin:5px auto 8px;gap:clamp(16px,8vw,34px)}
+ .rental-icon-nav svg{width:46px}
+ .rental-icon-nav span{font-size:8px}
+ .hub-section{padding-top:24px}
+ .hub-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;padding:0 12px 8px 0;margin-top:12px}
+ .hub-card{min-width:0;max-width:none;flex:none}
+ .hub-visual{height:125px}
+ .hub-card-copy{padding:10px}
+ .hub-card-copy h3{font-size:clamp(20px,5.7vw,28px)}
+ .hub-card-copy p{font-size:10px;line-height:1.35}
+ .hub-link{font-size:7px;letter-spacing:1px}
+ .hub-card.cleanup-hub{grid-column:1/-1;grid-template-columns:1fr 1fr}
+ .hub-card.cleanup-hub .hub-visual{min-height:145px;height:100%}
+}
