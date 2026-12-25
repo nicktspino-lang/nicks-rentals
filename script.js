@@ -47,3 +47,32 @@ form.addEventListener('submit', event => {
   document.getElementById('form-feedback').textContent = 'Opening your email app with the quote request. Please send the prepared message to complete your request.';
   window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
 });
+
+// Interactive 3D-style product preview. This tilts the existing product image;
+// a true photo-based 360 spin can be enabled once a full angle sequence is available.
+const viewer = document.getElementById('mower-viewer');
+if (viewer) {
+  const product = document.getElementById('viewer-mower-image');
+  const angleReadout = document.getElementById('viewer-angle');
+  let angle = 0, dragging = false, startX = 0, startAngle = 0;
+  const paint = () => {
+    const tilt = Math.max(-34, Math.min(34, angle));
+    product.style.transform = 'perspective(900px) rotateY(' + tilt + 'deg) scale(' + (1 + Math.abs(tilt) / 500) + ')';
+    angleReadout.textContent = (Math.round(angle) % 360 + 360) % 360 + '°';
+  };
+  const nudge = amount => { angle = Math.max(-34, Math.min(34, angle + amount)); paint(); };
+  document.getElementById('viewer-left')?.addEventListener('click', () => nudge(-8));
+  document.getElementById('viewer-right')?.addEventListener('click', () => nudge(8));
+  viewer.addEventListener('pointerdown', event => {
+    if (event.target.closest('button')) return;
+    dragging = true; startX = event.clientX; startAngle = angle;
+    viewer.setPointerCapture(event.pointerId); viewer.classList.add('is-dragging');
+  });
+  viewer.addEventListener('pointermove', event => {
+    if (!dragging) return;
+    angle = Math.max(-34, Math.min(34, startAngle + (event.clientX - startX) * .22)); paint();
+  });
+  const stop = () => { dragging = false; viewer.classList.remove('is-dragging'); };
+  viewer.addEventListener('pointerup', stop);
+  viewer.addEventListener('pointercancel', stop);
+}
