@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nick's Rentals design preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#0b0810;color:#f6f3fa;font:400 16px/1.55 Inter,system-ui,sans-serif;padding-bottom:88px}
+h1,h2,h3,.brand b,.price{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.02}
+.note{background:#f4c95d;color:#1d1400;font-size:13px;font-weight:600;padding:8px 16px;text-align:center}
+header,section,footer{padding:20px max(20px,calc(50% - 520px))}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff14}
+.brand{display:flex;gap:10px;align-items:center}.brand b{font-size:17px;font-weight:900}.brand small{display:block;font-size:11px;letter-spacing:.22em;color:#b99ae0}
+.menu{font-size:24px}.k{font-size:12px;letter-spacing:.2em;color:#c29bff;font-weight:600;margin-bottom:10px}
+.hero{padding-top:36px;background:radial-gradient(90% 55% at 50% 62%,#3b1a66 0,transparent 70%)}h1{font-size:clamp(46px,13vw,92px);font-weight:900}h1 span{color:#a866ff}
+.stage{position:relative;min-height:250px;display:grid;place-items:center;margin:10px 0;touch-action:pan-y;cursor:grab}
+.stage:after{content:"";position:absolute;left:8%;right:8%;bottom:14px;height:34px;border-radius:50%;background:radial-gradient(#a866ff66,transparent 70%);z-index:0}
+.stage img{position:relative;z-index:1;width:100%;max-width:560px;max-height:340px;object-fit:contain}
+.rot{display:flex;justify-content:center;gap:14px;align-items:center;font-size:12px;color:#b8aec6}.rot button{width:46px;height:46px;border-radius:50%;border:1px solid #a866ff88;background:#160d24;color:#fff;font-size:20px}
+.btn{display:block;width:100%;text-align:center;padding:17px;border-radius:12px;background:#8b3df0;color:#fff;font-weight:600;border:0;font-size:16px;text-decoration:none}.ghost{background:transparent;border:1px solid #ffffff33;margin-top:10px}
+.rate{display:grid;grid-template-columns:repeat(3,1fr);margin-top:18px;border:1px solid #ffffff1f;border-radius:14px;text-align:center}.rate div{padding:14px 4px}.rate div+div{border-left:1px solid #ffffff1f}.rate b{display:block;font-size:21px}.rate small{color:#b8aec6;font-size:12px}
+h2{font-size:34px;font-weight:800;margin-bottom:18px}section{padding-top:44px}
+.card{background:#15101d;border:1px solid #ffffff14;border-radius:18px;overflow:hidden;margin-bottom:16px}.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#221833}.card div{padding:18px}.card h3{font-size:22px}.card p{color:#b8aec6;margin:6px 0 0}.price{color:#c29bff;font-size:20px;font-weight:800;margin-top:10px}
+@media(min-width:800px){.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.btn{max-width:420px}}
+label{display:block;font-size:13px;color:#b8aec6;margin-bottom:14px}input,select{display:block;width:100%;margin-top:6px;padding:15px;border-radius:12px;border:1px solid #ffffff26;background:#15101d;color:#fff;font-size:16px}
+footer{color:#8f859d;font-size:13px;margin-top:40px;border-top:1px solid #ffffff14}
+.bar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 2fr;gap:10px;padding:12px 16px;background:#0b0810f2;border-top:1px solid #ffffff1f;z-index:5}.bar a{margin:0}
+</style></head><body>
+<div class="note">DESIGN PREVIEW ONLY. Not the live site. The form does not send.</div>
+<header><div class="brand"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M24 2 44 12v24L24 46 4 36V12z" fill="#160d24" stroke="#a866ff" stroke-width="2"/><path d="M12 33V15h3.5l7 11V15H26v18h-3.5l-7-11v11zM29 33V15h7q5 0 5 5.500 0 4-3 5l4 7.500h-4l-3.500-7h-2v7zm3.500-10h3q2 0 2-2.500t-2-2.500h-3z" fill="#fff"/></svg><div><b>NICK'S RENTALS</b><small>WESTERN NEW YORK</small></div></div><span class="menu" aria-hidden="true">&#9776;</span></header>
+<section class="hero"><p class="k">MIDDLEPORT &middot; MEDINA &middot; HARTLAND</p><h1>Pro power.<br><span>Day rate.</span></h1>
+<div class="stage" id="stage"><img id="m" src="https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769084066-ED4M9E6UIZP45AJHXRDY/991277_ZT-HD_52_FR34.png" alt="Gravely ZT-HD52 (factory photo)"></div>
+<div class="rot"><button id="l" aria-label="Rotate left">&#8630;</button><span>Drag to rotate &middot; factory photos</span><button id="r" aria-label="Rotate right">&#8631;</button></div>
+<div class="rate"><div><b>$150</b><small>per day</small></div><div><b>52&Prime;</b><small>deck</small></div><div><b>0&deg;</b><small>turn radius</small></div></div>
+<p style="margin:18px 0"><b>Gravely ZT-HD52 zero-turn.</b> Ask about adding a trailer.</p><a class="btn" href="#book">Check availability</a></section>
+<section><p class="k">ALSO FROM NICK'S</p><h2>Weekend and yard, handled.</h2><div class="cards">
+<article class="card"><img src="https://pub-5f918558a0b74ea781b1fe510a8dc285.r2.dev/gallery-9.jpg" alt="Rockwood pop-up camper"><div><h3>Rockwood pop-up camper</h3><p>Pickup or delivery, optional setup.</p><p class="price">Delivery $4/mile &middot; Setup $75</p></div></article>
+<article class="card"><img src="https://pub-5f918558a0b74ea781b1fe510a8dc285.r2.dev/gallery-8.jpg" alt="Yard cleanup work"><div><h3>Overgrown yard cleanup</h3><p>Mowing and edging only.</p><p class="price">No-obligation quote</p></div></article></div></section>
+<section id="book"><p class="k">60-SECOND REQUEST</p><h2>Check your date.</h2>
+<label>What do you need?<select><option>Mower rental</option><option>Camper rental</option><option>Yard cleanup</option></select></label>
+<label>Date<input type="date"></label><label>Your name<input autocomplete="name"></label><label>Phone or email<input></label><button class="btn" type="button">Send request (preview)</button></section>
+<footer>Nick's Rentals &middot; (716) 997-0535</footer>
+<nav class="bar"><a class="btn ghost" href="tel:+17169970535">Call</a><a class="btn" href="#book">Check availability</a></nav>
+<script>const v=['https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769084066-ED4M9E6UIZP45AJHXRDY/991277_ZT-HD_52_FR34.png', 'https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769082696-Z34KTUN178UXH8BKKT4V/991277_ZT-HD_52_FL34.png', 'https://images.squarespace-cdn.com/content/v1/6171fe126371a207b0ac9bac/1744769082701-NXC7KD5A3574WQWYFHB0/991277_ZT-HD_52_PR.png'];let i=0,x=null;const m=document.getElementById('m'),s=document.getElementById('stage');const go=d=>{i=(i+d+v.length)%v.length;m.src=v[i]};
+l.onclick=()=>go(-1);r.onclick=()=>go(1);s.onpointerdown=e=>x=e.clientX;s.onpointermove=e=>{if(x!==null&&Math.abs(e.clientX-x)>32){go(e.clientX<x?1:-1);x=e.clientX}};onpointerup=onpointercancel=()=>x=null;m.draggable=false</script></body></html>
