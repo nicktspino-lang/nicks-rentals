@@ -49,7 +49,7 @@ form.addEventListener('submit', event => {
     'Service requested: mowing and edging only.'
   );
   document.getElementById('form-feedback').textContent = 'Opening your email app with the quote request. Please send the prepared message to complete your request.';
-  window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
+  window.location.href = 'mailto:nicksrentals716@gmail.com?subject=' + subject + '&body=' + body;
 });
 
 // Reliable automatic angle carousel for the exact Gravely ZT HD 52 (model 991277).
